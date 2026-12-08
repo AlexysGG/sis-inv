@@ -146,7 +146,7 @@ def create_app(test_config=None):
         if error:
             return jsonify({"error": error}), 400
 
-        status = cleaned.get("status", "pendiente")
+        status = "en_proceso"
         db = get_db()
         cursor = db.execute(
             """
